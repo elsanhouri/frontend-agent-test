@@ -24,6 +24,10 @@ label { display: block; font-size: .82rem; font-weight: 700; margin-bottom: .35r
 .list-heading { display: flex; align-items: center; justify-content: space-between; margin: 2rem 0 .9rem; }
 .list-heading h2 { font-size: 1.12rem; margin: 0; }
 .list-heading span { color: #667085; font-size: .85rem; }
+.filters { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: .9rem; }
+.filter-button { padding: .5rem .75rem; }
+.filter-button[aria-pressed='true'] { background: #4f46e5; border-color: #4f46e5; color: white; }
+.filter-button[aria-pressed='true']:hover { background: #4338ca; }
 .empty { text-align: center; padding: 2.5rem 1rem; border: 1px dashed #cbd2df; border-radius: .8rem; color: #667085; }
 .empty strong { color: #344054; }
 .empty p { margin: .35rem 0 0; }
@@ -47,6 +51,7 @@ label { display: block; font-size: .82rem; font-weight: 700; margin-bottom: .35r
   .manager { padding: 1rem; }
   .add-form, .task, .edit-form { align-items: stretch; flex-direction: column; }
   .add-form > button { width: 100%; }
+  .filters { display: grid; grid-template-columns: repeat(2, 1fr); }
   .task-content { grid-template-columns: 1fr; }
   .task-content label, .task-content select { grid-column: 1; }
   .task-content label { margin-top: .3rem; }
